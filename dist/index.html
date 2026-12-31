@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>example.com</title>
+    <meta name="description" content="Something new is coming to example.com.">
+    <style>
+      @font-face {
+        font-family: Overpass;
+        src: url(/Overpass-Regular.ttf);
+      }
+      @font-face {
+        font-family: Overpass;
+        src: url(/Overpass-SemiBold.ttf);
+        font-weight: 600;
+      }
+      @font-face {
+        font-family: Overpass;
+        src: url(/Overpass-ExtraBold.ttf);
+        font-weight: 700 900;
+      }
+      :root {
+        font:
+          16px Overpass,
+          system-ui;
+        color: #191815;
+        background: #f8f7f3;
+        --line: #e4e1d9;
+        --yellow: #ffc800;
+        --muted: #66645c;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        padding: 0 1.5rem;
+        line-height: 1.6;
+      }
+
+      header, main, footer {
+        width: 100%;
+        max-width: 44rem;
+        margin: 0 auto;
+      }
+
+      header {
+        padding: 1.25rem 0;
+        border-bottom: 1px solid var(--line);
+        font-weight: 800;
+      }
+
+      main { align-self: center; padding: 4rem 0; }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2.5rem, 8vw, 4.5rem);
+        font-weight: 800;
+        line-height: 1.05;
+      }
+
+      h1 span {
+        background: linear-gradient(transparent 65%, var(--yellow) 65%);
+      }
+
+      p { margin: 0 0 2rem; max-width: 32rem; color: var(--muted); font-size: 1.125rem; }
+
+      a.button {
+        display: inline-block;
+        padding: 0.75rem 1.25rem;
+        border-radius: 0.5rem;
+        background: var(--yellow);
+        color: inherit;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      a.button:hover { filter: brightness(0.95); }
+      a.button:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+      footer {
+        padding: 1.25rem 0;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header>example.com</header>
+
+    <main>
+      <h1>Something new is <span>coming soon</span></h1>
+      <p>We're working on it. In the meantime, feel free to get in touch.</p>
+      <a class="button" href="mailto:hello@example.com">Say hello</a>
+    </main>
+
+    <footer>&copy; 2027 example.com</footer>
+  </body>
+</html>
